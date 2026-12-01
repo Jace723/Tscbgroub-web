@@ -183,11 +183,11 @@
     "home.ceo.tagOnly": { ko: "대표이사", en: "CEO", zh: "代表理事" },
     "home.ceo.booksLink": { ko: "대표이사 이력과 주요저서 보기", en: "CEO profile & publications", zh: "查看代表理事履历与主要著作" },
     "home.ceo.lecturesLink": { ko: "강의 · 강연 이력 보기", en: "Teaching & lectures", zh: "查看课程与演讲" },
-    "home.ceo.title": { ko: "프레임워크를 만든 사람이 직접 자문합니다", en: "The author of the frameworks advises the work", zh: "框架的提出者亲自提供咨询" },
+    "home.ceo.title": { ko: "전략 프레임워크를 연구·개발하는 전문 경영자문 기업", en: "A specialized advisory firm built on proprietary strategic frameworks", zh: "自主研发战略框架的专业管理咨询企业" },
     "home.ceo.text": {
-      ko: "심준규 대표는 더솔루션컴퍼니비가 현장에서 적용하는 전략 프레임워크를 직접 집필하고 자문합니다.",
-      en: "Dr. Jace Shim personally authors and advises on the strategic frameworks applied by The Solution Company B.",
-      zh: "沈俊圭 (Jace Shim) 代表亲自撰写 The Solution Company B 在现场运用的战略框架，并亲自提供咨询。"
+      ko: "심준규 대표가 이끄는 더솔루션컴퍼니비는 학술 연구와 산업 현장 경험을 바탕으로 독자적인 전략 프레임워크와 검증 방법론을 개발·적용하고 있습니다.",
+      en: "Led by Dr. Jace Shim, The Solution Company B develops and applies proprietary strategic frameworks and assurance methodologies grounded in academic research and industry practice.",
+      zh: "在沈俊圭 (Jace Shim) 代表的带领下，解决方案公司B（The Solution Company B）立足学术研究与产业现场经验，自主研发并应用战略框架与鉴证方法论。"
     },
     "home.ceo.name": { ko: "심준규", en: "Jace Shim, Ph.D.", zh: "沈俊圭 (Jace Shim) 博士" },
     "home.ceo.role": { ko: "대표이사 · 경영학 박사 · 인하대학교 경영학과 겸임교수", en: "CEO · Ph.D. in Business Administration · Adjunct Professor, Inha University", zh: "代表理事 · 工商管理学博士 · 仁荷大学工商管理系兼任教授" },
