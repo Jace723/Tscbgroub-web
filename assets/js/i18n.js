@@ -69,6 +69,7 @@
       zh: "© 2026 The Solution Company B Co., Ltd., All Rights Reserved."
     },
     "footer.note": { ko: "글로벌 전략 자문 · 2014년 설립", en: "Global advisory · Established 2014", zh: "全球战略咨询 · 2014 年创立" },
+    "footer.research": { ko: "연구 아카이브 ↗", en: "RESEARCH ARCHIVE ↗", zh: "研究档案 ↗" },
 
     "cta.tag": { ko: "다음 단계", en: "Next step", zh: "下一步" },
     "cta.title": { ko: "다음 단계를 함께 설계합니다", en: "Let's design what comes next", zh: "与您一同设计下一步" },
@@ -487,6 +488,11 @@
       ko: "2015년부터 2026년까지 아홉 권의 저서를 출간연도와 출판사 기준으로 소개합니다.",
       en: "Nine books between 2015 and 2026, listed by publication year and publisher.",
       zh: "介绍 2015 年至 2026 年出版的九部著作，按出版年份与出版社排列。"
+    },
+    "about.books.researchLink": {
+      ko: "연구 아카이브 · 논문 보기",
+      en: "Research Archive · Papers",
+      zh: "研究档案与论文"
     },
     "about.office.caption": {
       ko: "전략은 회의실에서 끝나지 않습니다. 진단은 현장에서, 검증은 데이터에서 시작합니다.",
