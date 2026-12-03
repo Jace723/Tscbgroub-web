@@ -148,22 +148,128 @@
     }
   }
 
+  var shareState = { url: "", title: "", text: "" };
+  var shareNote = $("#shareNote");
+  var shareNoteTimer = 0;
+
+  function plainText(html) {
+    var box = doc.createElement("div");
+    box.innerHTML = html || "";
+    return (box.textContent || box.innerText || "").replace(/\s+/g, " ").trim();
+  }
+
+  function leadText(article, l) {
+    var html = (article.body && (article.body[l] || article.body.ko)) || "";
+    var m = /<p class="art-lead">([\s\S]*?)<\/p>/.exec(html) ||
+            /<p[^>]*>([\s\S]*?)<\/p>/.exec(html);
+    var text = m ? plainText(m[1]) : plainText(html);
+    if (text.length > 150) {
+      text = text.slice(0, 148).replace(/\s+\S*$/, "") + "…";
+    }
+    return text;
+  }
+
+  function flashShareNote(message) {
+    if (!shareNote) return;
+    shareNote.textContent = message;
+    shareNote.classList.add("is-visible");
+    if (shareNoteTimer) window.clearTimeout(shareNoteTimer);
+    shareNoteTimer = window.setTimeout(function () {
+      shareNote.classList.remove("is-visible");
+    }, 1800);
+  }
+
+  function legacyCopy(text) {
+    try {
+      var ta = doc.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      ta.style.opacity = "0";
+      doc.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, ta.value.length);
+      var ok = doc.execCommand("copy");
+      doc.body.removeChild(ta);
+      return ok;
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function copyShareText() {
+    var parts = [];
+    if (shareState.title) parts.push(shareState.title);
+    if (shareState.text) parts.push(shareState.text);
+    if (shareState.url) parts.push(shareState.url);
+    var text = parts.join("\n\n");
+    var okMsg = dictValue("insight.share.copied", lang(), "복사됨");
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () {
+        flashShareNote(okMsg);
+      }, function () {
+        if (legacyCopy(text)) flashShareNote(okMsg);
+      });
+    } else if (legacyCopy(text)) {
+      flashShareNote(okMsg);
+    }
+  }
+
   function syncShare(article) {
     if (!article || !shareLinks.length) return;
     var l = lang();
     var url = shareUrl(article.id);
     var title = (article.title && (article.title[l] || article.title.ko)) || "";
+    shareState.url = url;
+    shareState.title = title;
+    shareState.text = leadText(article, l);
     var targets = {
       x:
         "https://twitter.com/intent/tweet?text=" + encodeURIComponent(title) +
         "&url=" + encodeURIComponent(url),
       facebook: "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(url),
       linkedin:
-        "https://www.linkedin.com/sharing/share-offsite/?url=" + encodeURIComponent(url)
+        "https://www.linkedin.com/sharing/share-offsite/?url=" + encodeURIComponent(url),
+      naver:
+        "https://share.naver.com/web/shareView?url=" + encodeURIComponent(url) +
+        "&title=" + encodeURIComponent(title)
     };
     shareLinks.forEach(function (el) {
-      var target = targets[el.getAttribute("data-share")];
-      if (target) el.setAttribute("href", target);
+      var kind = el.getAttribute("data-share");
+      var target = targets[kind];
+      if (target) {
+        el.setAttribute("href", target);
+      } else if (kind === "copy" || kind === "native") {
+        el.setAttribute("title", el.getAttribute("aria-label") || "");
+      }
+    });
+    var nativeBtn = doc.querySelector('[data-share="native"]');
+    if (nativeBtn) nativeBtn.hidden = !(navigator.share && typeof navigator.share === "function");
+  }
+
+  var copyBtn = doc.querySelector('[data-share="copy"]');
+  if (copyBtn) {
+    copyBtn.addEventListener("click", function (ev) {
+      ev.preventDefault();
+      copyShareText();
+    });
+  }
+  var nativeBtn = doc.querySelector('[data-share="native"]');
+  if (nativeBtn) {
+    nativeBtn.addEventListener("click", function (ev) {
+      ev.preventDefault();
+      if (!navigator.share) return;
+      try {
+        var p = navigator.share({
+          title: shareState.title,
+          text: shareState.text,
+          url: shareState.url
+        });
+        if (p && p.catch) p.catch(function () {});
+      } catch (e) {
+        /* the browser refused the share sheet — nothing else to do */
+      }
     });
   }
 

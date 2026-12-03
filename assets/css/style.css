@@ -1573,6 +1573,29 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
   text-decoration: underline;
   text-underline-offset: 2px;
 }
+
+.article-body .art-figure { margin: 30px 0 34px; }
+.article-body .art-figure img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+.article-body .art-figure figcaption {
+  margin-top: 10px;
+  font-size: 0.8125rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.article-body .table-wrap {
+  margin: 22px 0 8px;
+  -webkit-overflow-scrolling: touch;
+}
+.article-body .table-wrap + .art-source { margin-top: 0; }
+.article-body .art-table + .art-source { margin-top: 0; }
+@media (max-width: 640px) {
+  .article-body .art-table { min-width: 460px; }
+}
 .art-author {
   margin-top: 38px;
   padding-top: 22px;
@@ -1610,6 +1633,27 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .share-btn svg { width: 15px; height: 15px; fill: currentColor; }
 .share-btn:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
 .share-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.share-btn .share-glyph {
+  font-family: var(--serif, Georgia, serif);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.share-note {
+  font-size: 0.6875rem;
+  letter-spacing: 0.04em;
+  color: var(--navy);
+  background: var(--slate);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  padding: 5px 9px;
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateY(-2px);
+  transition: opacity 0.2s var(--ease), transform 0.2s var(--ease);
+  pointer-events: none;
+}
+.share-note.is-visible { opacity: 1; transform: none; }
 .mb-divider {
   width: 1px;
   height: 22px;
@@ -1620,9 +1664,10 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
   .modal-bar { padding: 10px 14px; }
   .modal-bar .mb-label { display: none; }
   .modal-bar .mb-tools { gap: 6px; }
-  .share-group { gap: 5px; }
-  .share-btn { width: 42px; height: 42px; }
-  .share-btn svg { width: 16px; height: 16px; }
+  .share-group { gap: 4px; }
+  .share-btn { width: 36px; height: 36px; }
+  .share-btn svg { width: 15px; height: 15px; }
+  .share-note { padding: 4px 7px; font-size: 0.625rem; }
 }
 
 /* 11. Contact -------------------------------------------------------------- */

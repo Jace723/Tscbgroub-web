@@ -394,6 +394,7 @@
 
   var A5_KO =
     '<p class="art-lead">2026년 12월 2일, 미국의 디지털 경제 매체 비즈니스 인사이더(Business Insider)가 전체 직원의 약 25%를 줄이는 구조조정 계획을 발표했다. 올해만 5월 편집국 인력 감축, 9월 기술·제품 부서 축소에 이은 세 번째이고, 최근 5년으로 넓히면 다섯 번째다. 속보와 화제성 기사로 글로벌 웹 트래픽을 모으던 매체가 스스로 \'더 작은 회사(a smaller company)\'가 되겠다고 선언한 배경에는 인터넷 뉴스 산업을 지탱해 온 트래픽 수익 모델이 더 이상 작동하지 않는다는 판단이 있다.</p>' +
+    '<figure class="art-figure"><img src="assets/images/insight-bi-traffic-shift-20261203.png" alt="비즈니스 인사이더의 도달률 중심 모델에서 깊이·프랜차이즈 모델로의 수익 구조 전환 도식" width="1200" height="720" loading="lazy" decoding="async"><figcaption>도달률 위주의 과거 모델과 깊이·프랜차이즈 중심의 전환 모델 비교 (자체 제작)</figcaption></figure>' +
     '<h2>트래픽 73%가 사라진 자리</h2>' +
     '<p>크리스티안 베슬러(Christian Baesler) 최고경영자가 직원들에게 보낸 메모는 위기의 성격을 분명히 밝힌다. 검색엔진과 소셜미디어가 더 이상 안정적인 유입을 보내지 않고, 인공지능(AI)이 점점 더 많은 질문에 직접 답을 내놓는다는 것이다. 트래픽 분석 기관 시밀러웹(Similarweb)의 집계로 비즈니스 인사이더의 글로벌 웹사이트 방문 수는 지난 5년간 73% 줄었고, 2024년 8월 이후만 보면 67%가 빠졌다. 검색 결과 맨 위에 AI 요약 답변이 자리를 잡으면서 기사 링크를 눌러 원문으로 들어갈 이유가 줄어든 결과다.</p>' +
     '<p>지난 20년간 인터넷 언론의 공식은 단순했다. 검색 키워드와 자극적인 제목에 맞춘 기사를 빠르게 대량 생산해 노출을 늘리고, 그렇게 모은 페이지뷰에 디스플레이 광고를 붙였다. 검색과 소셜이라는 두 개의 큰 수도꼭지가 잠기기 시작하자, 도달률에 기대어 몸집을 키운 매체들이 한꺼번에 고정비 압박에 들어섰다.</p>' +
@@ -409,6 +410,7 @@
 
   var A5_EN =
     '<p class="art-lead">On 2 December 2026, Business Insider, the American digital business and technology publication, announced a restructuring that will cut about 25% of its staff. It is the third round this year, after newsroom reductions in May and cuts in technology and product in September, and the fifth in five years. A publication that once swept in global web traffic with breaking news and eye-catching stories has declared that it will become a smaller company, and behind that declaration is the judgement that the traffic-based revenue model which sustained online news no longer works.</p>' +
+    '<figure class="art-figure"><img src="assets/images/insight-bi-traffic-shift-20261203.png" alt="Diagram of Business Insider moving from a reach-led model to a depth and franchise model" width="1200" height="720" loading="lazy" decoding="async"><figcaption>From a reach-led model to a depth and franchise model (own graphic)</figcaption></figure>' +
     '<h2>The space where 73% of the traffic used to be</h2>' +
     '<p>In a memo to staff, CEO Christian Baesler named the nature of the crisis plainly: search engines and social platforms no longer send dependable traffic, and AI increasingly answers questions directly. According to Similarweb, visits to the Business Insider global website have fallen 73% in five years, and 67% since August 2024 alone. With AI summaries sitting at the top of the search results page, there is less reason to click through to the original article.</p>' +
     '<p>For twenty years the formula of online news was simple: mass-produce stories tuned to search keywords and arresting headlines, push them up the search and portal rankings, and sell display advertising against the page views that followed. As the two big taps, search and social, began to close, outlets that had grown on reach alone met their fixed-cost wall at the same time.</p>' +
@@ -424,6 +426,7 @@
 
   var A5_ZH =
     '<p class="art-lead">2026 年 12 月 2 日，美国代表性数字商业媒体商业内幕（Business Insider）宣布裁减约 25% 的员工。这已是今年内的第三轮，此前 5 月削减编辑部门、9 月压缩技术与产品部门，若把时间拉长到近五年，则是第五次。一家曾以快讯与话题性报道席卷全球网页流量的媒体，公开宣布自己要成为「更小的公司」，其背后是这样一种判断：支撑网络新闻的流量营收模式，已经不再奏效。</p>' +
+    '<figure class="art-figure"><img src="assets/images/insight-bi-traffic-shift-20261203.png" alt="商业内幕从覆盖型模式转向深度与特许经营模式的营收结构示意图" width="1200" height="720" loading="lazy" decoding="async"><figcaption>从覆盖型模式到以深度与特许经营为核心的转变（自制图表）</figcaption></figure>' +
     '<h2>流量消失 73% 之后</h2>' +
     '<p>首席执行官克里斯蒂安·贝斯勒（Christian Baesler）在致员工的备忘录中把危机的性质说得很清楚：搜索引擎与社交媒体不再带来稳定的流量，而人工智能（AI）正在直接回答越来越多的问题。据流量分析机构 Similarweb 统计，商业内幕全球网站的访问量近五年下降 73%，仅 2024 年 8 月以来的降幅就达 67%。当 AI 摘要答案占据搜索结果最上方，用户点击链接进入原文的理由便随之消失。</p>' +
     '<p>过去二十年，网络媒体的公式很简单：按搜索关键词与吸睛标题快速批量生产报道，推到搜索与门户的前列，再用由此聚集的页面浏览量换取展示广告。当搜索与社交这两个巨大的水龙头开始关闭，靠覆盖率扩张规模的媒体便同时撞上了固定成本的天花板。</p>' +

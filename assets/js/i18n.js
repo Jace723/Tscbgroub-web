@@ -734,6 +734,10 @@
     "insight.share.x": { ko: "X(트위터)에 공유", en: "Share on X", zh: "分享到 X（Twitter）" },
     "insight.share.facebook": { ko: "페이스북에 공유", en: "Share on Facebook", zh: "分享到 Facebook" },
     "insight.share.linkedin": { ko: "링크드인에 공유", en: "Share on LinkedIn", zh: "分享到 LinkedIn" },
+    "insight.share.naver": { ko: "네이버에 공유", en: "Share on Naver", zh: "分享到 Naver" },
+    "insight.share.copy": { ko: "요약과 링크 복사", en: "Copy summary and link", zh: "复制摘要与链接" },
+    "insight.share.native": { ko: "기기로 공유", en: "Share via device", zh: "通过设备分享" },
+    "insight.share.copied": { ko: "복사됨", en: "Copied", zh: "已复制" },
     "insight.count": { ko: "총 137편 아카이브", en: "137 Archived Insights", zh: "共 137 篇档案" },
     "insight.langNote": { ko: "ESG · AI·AEO·GEO · 비즈니스 모델링", en: "ESG · AI·AEO·GEO · Business Modeling", zh: "ESG · AI·AEO·GEO · 商业模式设计" },
 
