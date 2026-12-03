@@ -444,9 +444,9 @@
       date: { ko: "2026. 12. 3", en: "3 Dec 2026", zh: "2026. 12. 3" },
       read: { ko: "약 7분", en: "7 min read", zh: "约 7 分钟" },
       title: {
-        ko: "트래픽 73% 증발과 25% 감원, AI가 바꾼 미디어의 수익 공식",
-        en: "73% of Traffic Gone, 25% of Staff Cut: How AI Rewrote the Media Revenue Formula",
-        zh: "流量蒸发 73%、裁员 25%：AI 改写的媒体营收公式"
+        ko: "클릭 없는 AI 검색 시대, 언론과 기업 콘텐츠의 생존 전략",
+        en: "The Zero-Click AI Era: How Media and Corporate Content Survive",
+        zh: "零点击AI搜索时代，媒体与企业内容的生存战略"
       },
       excerpt: {
         ko: "클릭을 모아 광고를 파는 공식이 끝났다. 도달률에서 깊이로, 트래픽에서 신뢰로 옮겨가는 미디어와 콘텐츠 시장의 다음 수익 구조.",
