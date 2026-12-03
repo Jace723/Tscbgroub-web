@@ -719,9 +719,9 @@
     "insight.archive.tag": { ko: "전체 아카이브", en: "Full Archive", zh: "全部档案" },
     "insight.archive.title": { ko: "기존 칼럼 · 인사이트 아카이브", en: "Published Columns & Insights Archive", zh: "既有专栏 · 洞察档案" },
     "insight.archive.lead": {
-      ko: "AI·AEO/GEO 전략, ESG 모델링, ESG 인사이트로 이어온 칼럼 136편을 분야별로 확인하실 수 있습니다.",
-      en: "All 136 articles — AI/AEO/GEO strategy, ESG business modelling and ESG insight — arranged by practice area.",
-      zh: "可按领域查阅 AI·AEO/GEO 战略、ESG 模型化与 ESG 洞察共 136 篇专栏。"
+      ko: "AI·AEO/GEO 전략, ESG 모델링, ESG 인사이트로 이어온 칼럼 137편을 분야별로 확인하실 수 있습니다.",
+      en: "All 137 articles — AI/AEO/GEO strategy, ESG business modelling and ESG insight — arranged by practice area.",
+      zh: "可按领域查阅 AI·AEO/GEO 战略、ESG 模型化与 ESG 洞察共 137 篇专栏。"
     },
     "insight.filter.all": { ko: "전체", en: "All", zh: "全部" },
     "insight.filter.esg": { ko: "ESG", en: "ESG", zh: "ESG" },
@@ -734,7 +734,7 @@
     "insight.share.x": { ko: "X(트위터)에 공유", en: "Share on X", zh: "分享到 X（Twitter）" },
     "insight.share.facebook": { ko: "페이스북에 공유", en: "Share on Facebook", zh: "分享到 Facebook" },
     "insight.share.linkedin": { ko: "링크드인에 공유", en: "Share on LinkedIn", zh: "分享到 LinkedIn" },
-    "insight.count": { ko: "총 136편 아카이브", en: "136 Archived Insights", zh: "共 136 篇档案" },
+    "insight.count": { ko: "총 137편 아카이브", en: "137 Archived Insights", zh: "共 137 篇档案" },
     "insight.langNote": { ko: "ESG · AI·AEO·GEO · 비즈니스 모델링", en: "ESG · AI·AEO·GEO · Business Modeling", zh: "ESG · AI·AEO·GEO · 商业模式设计" },
 
     /* ---- CONTACT ------------------------------------------------------- */
