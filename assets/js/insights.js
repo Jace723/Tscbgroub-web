@@ -392,7 +392,69 @@
     '<p>AI 代为一家人订下东京机票，已不再是遥远的未来。率先拿出「不以便利交换隐私，而是两者兼顾」的设计的企业，将写下下一个市场的标准；韩国企业当下所需的准备，也应从这一点出发。</p>' +
     '<p class="art-source">本文原载于 Must News（머스트뉴스）2026 年 11 月 26 日。原文： <a href="https://mustnews.co.kr/View.aspx?No=4330465" target="_blank" rel="noopener noreferrer">Must News · 2026. 11. 26</a></p>';
 
+  var A5_KO =
+    '<p class="art-lead">2026년 12월 2일, 미국의 디지털 경제 매체 비즈니스 인사이더(Business Insider)가 전체 직원의 약 25%를 줄이는 구조조정 계획을 발표했다. 올해만 5월 편집국 인력 감축, 9월 기술·제품 부서 축소에 이은 세 번째이고, 최근 5년으로 넓히면 다섯 번째다. 속보와 화제성 기사로 글로벌 웹 트래픽을 모으던 매체가 스스로 \'더 작은 회사(a smaller company)\'가 되겠다고 선언한 배경에는 인터넷 뉴스 산업을 지탱해 온 트래픽 수익 모델이 더 이상 작동하지 않는다는 판단이 있다.</p>' +
+    '<h2>트래픽 73%가 사라진 자리</h2>' +
+    '<p>크리스티안 베슬러(Christian Baesler) 최고경영자가 직원들에게 보낸 메모는 위기의 성격을 분명히 밝힌다. 검색엔진과 소셜미디어가 더 이상 안정적인 유입을 보내지 않고, 인공지능(AI)이 점점 더 많은 질문에 직접 답을 내놓는다는 것이다. 트래픽 분석 기관 시밀러웹(Similarweb)의 집계로 비즈니스 인사이더의 글로벌 웹사이트 방문 수는 지난 5년간 73% 줄었고, 2024년 8월 이후만 보면 67%가 빠졌다. 검색 결과 맨 위에 AI 요약 답변이 자리를 잡으면서 기사 링크를 눌러 원문으로 들어갈 이유가 줄어든 결과다.</p>' +
+    '<p>지난 20년간 인터넷 언론의 공식은 단순했다. 검색 키워드와 자극적인 제목에 맞춘 기사를 빠르게 대량 생산해 노출을 늘리고, 그렇게 모은 페이지뷰에 디스플레이 광고를 붙였다. 검색과 소셜이라는 두 개의 큰 수도꼭지가 잠기기 시작하자, 도달률에 기대어 몸집을 키운 매체들이 한꺼번에 고정비 압박에 들어섰다.</p>' +
+    '<h2>도달률에서 깊이로, 프랜차이즈 모델</h2>' +
+    '<p>이번 구조조정에서 눈여겨볼 대목은 인력 규모가 아니라 조직의 뼈대를 바꾸는 방식이다. 비즈니스 인사이더는 뉴스룸을 속보와 일반 독자를 맡는 리치(Reach) 조직, 특정 전문 영역에 집중하는 뎁스(Depth) 조직으로 나눈다. 중심에는 프랜차이즈 모델이 있다. 시장, 중소기업, 벤처투자, 법률 AI처럼 전문성과 지불 의사가 있는 영역을 골라 인지도 있는 기자를 개인 브랜드로 세우겠다는 구상이다. 이미 운영 중인 CMO 인사이더, VC 인사이더처럼 특정 직군과 의사결정권자가 돈을 내고 찾아 읽는 콘텐츠로 승부한다는 뜻이다.</p>' +
+    '<p>2027년에는 기자가 자신이 만든 프랜차이즈에서 나온 수익과 가치를 회사와 나누는 보상 모델도 도입한다. 매체 간판 뒤에 기자가 숨는 구조에서 벗어나, 스타 애널리스트나 1인 크리에이터처럼 기자의 전문성과 평판이 곧 구독료와 스폰서십, 오프라인 행사 수익으로 이어지는 구조다.</p>' +
+    '<h2>웹사이트를 벗어난 생존</h2>' +
+    '<p>웹 방문은 급감했지만 비즈니스 인사이더에는 유튜브 구독자 3,800만 명과 소셜미디어 팔로어 2억 3,400만 명이 남아 있다. 기사 링크를 눌러 광고를 띄우는 방식에서 벗어나 뉴스레터, 영상, 오디오, 라이브 이벤트처럼 독자가 이미 머무는 채널로 찾아가 수익을 다변화하겠다는 전략이다. 도달의 장소가 바뀐 것이지 도달 자체를 포기한 것은 아니다.</p>' +
+    '<p>콘텐츠의 기준도 함께 높였다. AI가 요약할 수 있는 단순 전달 기사의 비중을 줄이고, 2024년 40% 수준이던 단독·오리지널 보도 비중을 올해 8월 80%까지 끌어올렸다. 누구나 쓸 수 있는 받아쓰기 기사는 AI 요약으로 대체되는 순간 가치가 0에 가까워진다. 발로 뛴 1차 정보와 현업의 맥락을 꿰뚫는 해석만이 희소 자원으로 남는다.</p>' +
+    '<h2>한국 콘텐츠 시장이 마주할 국면</h2>' +
+    '<p>이 사례는 미국 미디어 업계만의 일이 아니다. 한국도 포털 뉴스 소비의 정체와 생성형 AI 검색의 확산 속에서 같은 구조적 전환기에 들어와 있다. 단순 이슈를 짜깁기해 클릭을 유도하던 인터넷 매체의 영향력은 이미 빠르게 식고 있다.</p>' +
+    '<p>앞으로의 시장은 양극화로 재편될 가능성이 크다. 불특정 다수의 트래픽에 기대어 박리다매로 광고를 팔던 범용 매체는 위축되고, 특정 산업과 직군에 꼭 필요한 1차 데이터와 날카로운 관점을 내놓는 버티컬 미디어, 신뢰받는 전문가 개인의 브랜드가 시장을 주도한다. 기업과 개인도 불특정 노출을 늘리는 홍보에서 벗어나, AI가 인용할 수밖에 없는 원천 지식과 특정 독자가 직접 찾아오는 채널을 함께 갖춰야 한다. 트래픽이 아니라 신뢰가 수익의 기초가 되는 국면이다.</p>';
+
+  var A5_EN =
+    '<p class="art-lead">On 2 December 2026, Business Insider, the American digital business and technology publication, announced a restructuring that will cut about 25% of its staff. It is the third round this year, after newsroom reductions in May and cuts in technology and product in September, and the fifth in five years. A publication that once swept in global web traffic with breaking news and eye-catching stories has declared that it will become a smaller company, and behind that declaration is the judgement that the traffic-based revenue model which sustained online news no longer works.</p>' +
+    '<h2>The space where 73% of the traffic used to be</h2>' +
+    '<p>In a memo to staff, CEO Christian Baesler named the nature of the crisis plainly: search engines and social platforms no longer send dependable traffic, and AI increasingly answers questions directly. According to Similarweb, visits to the Business Insider global website have fallen 73% in five years, and 67% since August 2024 alone. With AI summaries sitting at the top of the search results page, there is less reason to click through to the original article.</p>' +
+    '<p>For twenty years the formula of online news was simple: mass-produce stories tuned to search keywords and arresting headlines, push them up the search and portal rankings, and sell display advertising against the page views that followed. As the two big taps, search and social, began to close, outlets that had grown on reach alone met their fixed-cost wall at the same time.</p>' +
+    '<h2>From reach to depth, and the franchise model</h2>' +
+    '<p>What matters in this restructuring is not the size of the cut but the change to the structure beneath it. Business Insider is splitting its newsroom into a Reach organisation for breaking and general-interest stories and a Depth organisation focused on particular professional domains. At the centre is a franchise model: choose areas where expertise commands payment such as markets, small business, venture capital and legal AI, and build individual brands around journalists with recognition. The already running CMO Insider and VC Insider point to the aim, which is content that a specific profession or group of decision-makers pays to read.</p>' +
+    '<p>From 2027 the company plans a reward model in which a journalist shares in the revenue and value created by the franchise they built. Instead of hiding behind a masthead, a journalist becomes like a star analyst or an independent creator, whose expertise and reputation turn directly into subscriptions, sponsorship and event revenue.</p>' +
+    '<h2>Surviving outside the website</h2>' +
+    '<p>Web visits have collapsed, but Business Insider still holds 38 million YouTube subscribers and 234 million social followers. Rather than pulling readers to a page to show them advertising, it will go to the channels where they already spend time, from newsletters and video to audio and live events, and diversify revenue from there. The place of reach has moved; reach itself has not been abandoned.</p>' +
+    '<p>The bar for the content has risen with it. The share of stories that AI can simply summarise has been cut, while exclusive, original reporting rose from about 40% in 2024 to 80% by August this year. A story anyone could have written approaches zero value the moment AI can summarise it. What remains scarce is first-hand information gathered on the ground and interpretation that reads the context of an industry.</p>' +
+    '<h2>What Korean content faces next</h2>' +
+    '<p>None of this belongs only to the American media. Korea is entering the same structural shift, with portal news consumption flat and generative AI search spreading. The influence of outlets that stitched together trending issues to attract clicks is already fading quickly.</p>' +
+    '<p>The market ahead is likely to polarise. General outlets that sold advertising at volume on anonymous traffic will shrink, while vertical media that supply first-hand data and sharp perspective for a particular industry or profession, and the brands of trusted individual experts, take the lead. Companies and individuals likewise need to move past publicity aimed at anonymous exposure and build both source knowledge that AI has to cite and channels that a specific audience seeks out. Traffic is no longer the foundation of revenue; trust is.</p>';
+
+  var A5_ZH =
+    '<p class="art-lead">2026 年 12 月 2 日，美国代表性数字商业媒体商业内幕（Business Insider）宣布裁减约 25% 的员工。这已是今年内的第三轮，此前 5 月削减编辑部门、9 月压缩技术与产品部门，若把时间拉长到近五年，则是第五次。一家曾以快讯与话题性报道席卷全球网页流量的媒体，公开宣布自己要成为「更小的公司」，其背后是这样一种判断：支撑网络新闻的流量营收模式，已经不再奏效。</p>' +
+    '<h2>流量消失 73% 之后</h2>' +
+    '<p>首席执行官克里斯蒂安·贝斯勒（Christian Baesler）在致员工的备忘录中把危机的性质说得很清楚：搜索引擎与社交媒体不再带来稳定的流量，而人工智能（AI）正在直接回答越来越多的问题。据流量分析机构 Similarweb 统计，商业内幕全球网站的访问量近五年下降 73%，仅 2024 年 8 月以来的降幅就达 67%。当 AI 摘要答案占据搜索结果最上方，用户点击链接进入原文的理由便随之消失。</p>' +
+    '<p>过去二十年，网络媒体的公式很简单：按搜索关键词与吸睛标题快速批量生产报道，推到搜索与门户的前列，再用由此聚集的页面浏览量换取展示广告。当搜索与社交这两个巨大的水龙头开始关闭，靠覆盖率扩张规模的媒体便同时撞上了固定成本的天花板。</p>' +
+    '<h2>从覆盖走向深度，特许经营模式</h2>' +
+    '<p>此次重组值得注意之处，不是裁员规模，而是组织骨架的更换。商业内幕把编辑部一分为二：负责快讯与大众读者的「Reach（覆盖）」组织，以及聚焦特定专业领域的「Depth（深度）」组织。核心是「特许经营（Franchise）」模式：挑选市场、中小企业、风险投资、法律 AI 等既有专业性又有付费意愿的领域，围绕有知名度的记者个人建立品牌。已在运营的「CMO Insider」与「VC Insider」正说明这一点——做特定职业群体与决策者愿意付费阅读的内容。</p>' +
+    '<p>2027 年，公司还将引入让记者分享其特许经营所产生收益与价值的报酬模式。记者不再藏在媒体招牌之后，而像明星分析师或独立创作者一样，让专业性与声誉直接转化为订阅费、赞助与线下活动收入。</p>' +
+    '<h2>走出网站之外</h2>' +
+    '<p>网页访问量骤减，但商业内幕仍拥有 3,800 万 YouTube 订阅者与 2.34 亿社交媒体关注者。与其把读者拉回页面看广告，不如走向读者已经停留的渠道——新闻信、视频、音频、线下活动——在那里实现收入多元化。覆盖的场所变了，覆盖本身并未放弃。</p>' +
+    '<p>内容的标准也随之提高。可被 AI 简单概括的转述型报道比重被大幅压缩，独家原创报道的比例从 2024 年的约 40% 提升到今年 8 月的 80%。谁都能写的通稿，在被 AI 概括的那一刻价值就趋近于零。剩下的稀缺资源，只有跑现场得来的一手信息，以及穿透行业脉络的解读。</p>' +
+    '<h2>韩国内容市场即将面对的局面</h2>' +
+    '<p>这一案例并不只属于美国媒体。韩国同样在门户新闻消费停滞与生成式 AI 搜索扩散之中，进入相同的结构转换期。靠拼凑热点吸引点击的网络媒体，其影响力已在迅速消退。</p>' +
+    '<p>未来的市场很可能走向两极。依赖不确定多数流量的通用媒体将萎缩，而为特定产业与职业提供必需的一手数据与锐利视角的垂直媒体、以及值得信赖的专家个人品牌将主导市场。企业与个人也应摆脱追求不确定曝光的旧式宣传，同时建立 AI 不得不引用的源头知识与特定受众主动找来的渠道。流量不再是收入的基础，信任才是。</p>';
+
   var INSIGHTS = [
+    {
+      id: "business-insider-traffic-shift",
+      cat: { ko: "AI · 미디어 전략", en: "AI · Media Strategy", zh: "AI · 媒体战略" },
+      date: { ko: "2026. 12. 3", en: "3 Dec 2026", zh: "2026. 12. 3" },
+      read: { ko: "약 7분", en: "7 min read", zh: "约 7 分钟" },
+      title: {
+        ko: "트래픽 73% 증발과 25% 감원, AI가 바꾼 미디어의 수익 공식",
+        en: "73% of Traffic Gone, 25% of Staff Cut: How AI Rewrote the Media Revenue Formula",
+        zh: "流量蒸发 73%、裁员 25%：AI 改写的媒体营收公式"
+      },
+      excerpt: {
+        ko: "클릭을 모아 광고를 파는 공식이 끝났다. 도달률에서 깊이로, 트래픽에서 신뢰로 옮겨가는 미디어와 콘텐츠 시장의 다음 수익 구조.",
+        en: "The formula of collecting clicks and selling ads is over. Where media and corporate content move next: from reach to depth, from traffic to trust.",
+        zh: "靠点击换取广告的公式已经终结。媒体与企业内容的下一个营收结构：从覆盖走向深度，从流量走向信任。"
+      },
+      body: { ko: A5_KO, en: A5_EN, zh: A5_ZH }
+    },
     {
       id: "ai-agent-privacy-by-design",
       cat: { ko: "ESG · AI 전략", en: "ESG · AI Strategy", zh: "ESG · AI 战略" },
