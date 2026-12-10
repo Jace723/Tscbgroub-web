@@ -93,9 +93,17 @@ def check_html():
             errors.append(f"{page}: unclosed tags {c.stack}")
         parsed[page] = c
         for key, ref in c.refs:
-            if ref.startswith(("http://", "https://", "mailto:", "tel:", "#", "data:", "javascript:")):
+            if ref.startswith(("http://", "https://", "mailto:", "tel:", "#", "data:", "javascript:", "//")):
                 continue
-            target = os.path.normpath(os.path.join(ROOT, ref.split("#")[0].split("?")[0]))
+            # Root-absolute links (/about) resolve to the .html file GitHub Pages serves
+            # for that path; relative links resolve against the repo root.
+            clean = ref.split("#")[0].split("?")[0]
+            if clean == "" or clean == "/":
+                target = os.path.join(ROOT, "index.html")
+            else:
+                target = os.path.normpath(os.path.join(ROOT, clean.lstrip("/")))
+                if not os.path.exists(target) and os.path.exists(target + ".html"):
+                    target = target + ".html"
             if not os.path.exists(target):
                 errors.append(f"{page}: broken {key} -> {ref}")
     return parsed
