@@ -11,6 +11,9 @@ work/tscbgroup-web/
 ├─ what-we-do.html       WHAT WE DO  — 서비스 3개 영역, 진행 방식 3단계, 산업 모듈 10개
 ├─ insight-b.html        INSIGHT B   — 대표 칼럼 3편 + 페이지 내 아티클 뷰어(모달)
 ├─ contact.html          CONTACT     — 문의 폼(FormSubmit 전송 + mailto 병행), 본사 정보
+├─ favicon.svg           파비콘 원본(B 벡터 — 글꼴 불필요)
+├─ favicon.ico           16·32·48·64·128·256 멀티 아이콘
+├─ favicon-{16,32,48,96,192}x*.png, apple-touch-icon.png
 ├─ robots.txt
 ├─ sitemap.xml
 ├─ assets/
@@ -22,8 +25,19 @@ work/tscbgroup-web/
 │     ├─ hero-london.jpg      히어로(카나리 워프 야경, downloads/tscb-renewal/hero-london-modern.jpg를 압축 복사)
 │     ├─ about-office.jpg     ABOUT B 오피스 이미지(생성)
 │     └─ ai-esg-strategy.jpg  AI·ESG 전략 이미지(생성)
-└─ tools/validate.py     정적 검증 스크립트
+├─ tools/validate.py     정적 검증 스크립트
+└─ tools/make_favicon.py 파비콘 생성기(SVG 원본 + PNG·ICO)
 ```
+
+## 파비콘
+
+검색 결과·브라우저 탭에 회색 지구본 대신 `B` 로고가 나오도록 2026-12-16 만들었습니다.
+
+- 디자인: 64 viewBox 타일, 모서리 반경 12.16(19%) 투명 라운드, 배경 `#0B192C`, 흰색 `B`.
+  글자는 Inter Black(wght 900, optical size 32)을 아웃라인으로 바꿔 넣어 글꼴 없이도 같게 보입니다.
+  잉크 높이는 타일의 0.755(16px에서도 읽히도록 이전 탭 아이콘보다 크게).
+- 모든 페이지 `<head>`에 `/favicon.ico`(sizes any), `/favicon.svg`, 48·192 PNG, `apple-touch-icon`을 겁니다.
+- 다시 만들 때: `python3 tools/make_favicon.py` (값은 스크립트 상단 상수).
 
 ## 다국어 (KR | EN)
 
