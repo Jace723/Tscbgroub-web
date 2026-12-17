@@ -50,6 +50,8 @@ DESC_MAX = 200
 
 IMG_RE = re.compile(r"<img\b[^>]*>", re.IGNORECASE)
 ATTR_RE = re.compile(r'([a-zA-Z:-]+)\s*=\s*"([^"]*)"')
+SENTENCE_END = re.compile(r"[.!?…][”\"')\]]*(?=\s|$)")
+MIN_SENTENCE = 60
 
 
 def load_archive() -> list[dict]:
@@ -99,11 +101,30 @@ def first_image(body: str | None) -> tuple[str, str, int | None, int | None]:
 
 
 def clip(text: str, limit: int = DESC_MAX) -> str:
+    """A preview description that stops on a sentence, not mid-word.
+
+    Older archive entries were imported with summaries cut at a fixed length,
+    so many of them end inside a word. A shared preview should read as a
+    finished sentence, so this cuts back to the last full sentence (or, when
+    there is none, adds an ellipsis).
+    """
     text = re.sub(r"\s+", " ", (text or "")).strip()
-    if len(text) <= limit:
+    if not text:
+        return ""
+    ends = [m.end() for m in SENTENCE_END.finditer(text)]
+    if len(text) > limit:
+        inside = [e for e in ends if e <= limit]
+        if inside and inside[-1] >= MIN_SENTENCE:
+            return text[:inside[-1]].strip()
+        head = text[:limit - 1]
+        cut = head.rsplit(" ", 1)[0]
+        return (cut or head).rstrip(",.;:") + "…"
+    if ends and not re.search(r"[.!?…][”\"')\]]*$", text):
+        if ends[-1] >= MIN_SENTENCE:
+            return text[:ends[-1]].strip()
+    if re.search(r"[.!?…][”\"')\]]*$", text):
         return text
-    cut = text[:limit - 1].rsplit(" ", 1)[0]
-    return (cut or text[:limit - 1]).rstrip(",.;:") + "…"
+    return text.rstrip(",.;:") + "…"
 
 
 def page_html(post: dict) -> tuple[str, str]:
