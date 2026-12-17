@@ -74,9 +74,9 @@
     "cta.tag": { ko: "다음 단계", en: "Next step", zh: "下一步" },
     "cta.title": { ko: "다음 단계를 함께 설계합니다", en: "Let's design what comes next", zh: "与您一同设计下一步" },
     "cta.text": {
-      ko: "지금 결정해야 할 문제를 알려주십시오. 진단과 프레임워크, 실행 계획까지 함께 준비합니다.",
-      en: "Tell us the decision you are facing. We will bring the diagnosis, the framework and the delivery plan.",
-      zh: "请告诉我们您此刻必须做出的决策。我们将把诊断、框架与执行计划一并准备好。"
+      ko: "검증과 전략, AI 전환, 강연·협업까지. 필요한 일을 남겨 주시면 함께 준비합니다.",
+      en: "Assurance, strategy, AI transformation, lectures and partnerships — tell us what you need and we will prepare it with you.",
+      zh: "鉴证、战略、AI 转型、演讲与合作——请告诉我们所需，我们将与您一同准备。"
     },
     "cta.btn": { ko: "문의하기", en: "CONTACT", zh: "联系我们" },
 
@@ -743,11 +743,11 @@
 
     /* ---- CONTACT ------------------------------------------------------- */
     "contact.crumb": { ko: "문의", en: "Contact", zh: "联系" },
-    "contact.h1": { ko: "결정해야 할 문제부터 알려주십시오", en: "Start with the decision you are facing", zh: "请先告诉我们需要做出的决策" },
+    "contact.h1": { ko: "프로젝트와 자문 문의를 남겨주십시오", en: "Tell us about your project or advisory need", zh: "请留下项目与顾问咨询需求" },
     "contact.lead": {
-      ko: "검증 일정, 공시 마감, AI 검색에서의 노출처럼 지금 시급한 문제를 적어 주시면 담당자가 검토 후 회신드립니다.",
-      en: "Write the problem that is urgent now — an assurance timetable, a disclosure deadline, visibility in AI search — and we will review it and reply.",
-      zh: "无论是鉴证日程、披露截止日期，还是 AI 搜索中的曝光度，请写下此刻最紧要的问题，我们将在审核后回复。"
+      ko: "ESG 검증과 경영 전략 자문, AI 전환, 강연·협업 등 어떤 문의든 남겨 주시면 검토 후 회신드립니다.",
+      en: "ESG assurance, strategy and AI advisory, lectures and partnerships — whatever you have in mind, leave it here and we will review it and reply.",
+      zh: "ESG 鉴证、经营战略顾问、AI 转型、演讲与合作等各类咨询，欢迎留言，我们将在审核后回复。"
     },
     "contact.form.title": { ko: "문의 보내기", en: "Send an enquiry", zh: "发送咨询" },
     "contact.form.text": {

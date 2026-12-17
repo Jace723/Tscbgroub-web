@@ -3411,3 +3411,218 @@ html[data-lang="zh"] .lec-topics p { line-height: 1.5; }
   .lec-meta { letter-spacing: 0.09em; }
   .lec-foot { align-items: flex-start; flex-direction: column; }
 }
+
+/* ==========================================================================
+   16. Label legibility pass (2026-12-17)
+   Eyebrows, field labels, card tags, step/section numerals and supporting
+   copy were set at 9–12px, which read as faint specks on desktop. Two tiers
+   are used from here on: 14px for labels (eyebrows, field labels, card tags,
+   numerals at 15px) and 13px for tertiary meta (breadcrumbs, captions,
+   footer legal). Contrast is raised on every label that sat below 0.6 alpha.
+   ========================================================================== */
+
+/* Eyebrows / kickers ------------------------------------------------------- */
+.eyebrow {
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #6B5032; /* darker brass for text contrast on paper/slate */
+  margin-bottom: 18px;
+}
+.eyebrow::before {
+  width: 30px;
+  background: currentColor;
+  opacity: 1;
+}
+.section--navy .eyebrow,
+.hero .eyebrow,
+.page-hero .eyebrow,
+.cta-band .eyebrow {
+  color: #8ED2F2;
+}
+
+/* Section field labels (학력 · 연구·전문 분야 · 겸임 직함 · EXPERTS …) ---- */
+.detail-block h3 {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+.network-band .k {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+.card h3 small {
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #4B5563;
+}
+.svc-tag {
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #334155;
+}
+.fw-label,
+.info-item .k,
+.svc-deliver .k,
+.field label,
+.insight-card .ic-top,
+.insight-lead .ic-top,
+.insight-row .ic-top,
+.lec-meta,
+.lec-book .k,
+.profile-roles li .k,
+.hero-sig-item .k,
+.modal-bar .mb-label,
+.credential-panel dt,
+.credential-panel .cp-head .seal,
+.credential-panel .cp-head span {
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+.svc-deliver .k { padding-top: 1px; }
+.modal-bar .mb-label { font-weight: 600; }
+.credential-panel .cp-head strong { font-size: 1rem; }
+.profile-roles li .k { color: rgba(255, 255, 255, 0.74); }
+.hero-sig-item .k { color: rgba(255, 255, 255, 0.82); }
+.lec-meta { color: #6B5032; }
+.card h3 small { display: block; margin-bottom: 8px; }
+
+/* Numerals ---------------------------------------------------------------- */
+.card .card-index,
+.ind-no,
+.book .bno,
+.practice-card .num {
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+.svc-no,
+.step-list .st-no {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+.ind-no { color: #4B5563; margin-bottom: 20px; }
+
+/* Tertiary meta ----------------------------------------------------------- */
+.page-hero .crumb {
+  font-size: 0.8125rem;
+  letter-spacing: 0.12em;
+  color: rgba(255, 255, 255, 0.74);
+}
+.page-hero-meta {
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.8);
+}
+.page-hero-meta strong { font-weight: 600; }
+.page-hero .lead {
+  color: rgba(255, 255, 255, 0.84);
+  max-width: 56em;
+  text-wrap: pretty;
+}
+.media-caption,
+.book .meta,
+.article .art-meta,
+.badge,
+.footer-contact li .k,
+.footer-license,
+.brand-sub,
+.drawer-nav a .idx {
+  font-size: 0.8125rem;
+}
+.book .meta { letter-spacing: 0.06em; }
+.badge { font-weight: 700; letter-spacing: 0.12em; }
+.footer-license { letter-spacing: 0.04em; line-height: 1.6; }
+.footer-contact li .k { color: rgba(255, 255, 255, 0.72); }
+.brand-sub { letter-spacing: 0.2em; }
+.footer-bottom { font-size: 0.8125rem; color: rgba(255, 255, 255, 0.64); }
+.site-footer { color: rgba(255, 255, 255, 0.74); }
+.footer-brand p { font-size: 0.875rem; color: rgba(255, 255, 255, 0.74); }
+
+/* Supporting copy --------------------------------------------------------- */
+.card p,
+.industry p,
+.network-band p,
+.step-list p,
+.insight-card p,
+.insight-row p,
+.insight-lead p,
+.tick-list li,
+.fw-list li,
+.book .desc,
+.archive-card p,
+.lec-book p,
+.b-lex .d,
+.svc-desc,
+.step-list h4,
+.industry h3 {
+  font-size: 0.9375rem;
+}
+.card p,
+.industry p,
+.network-band p,
+.step-list p,
+.insight-card p,
+.insight-row p,
+.tick-list li,
+.fw-list li,
+.archive-card p,
+.lec-book p {
+  line-height: 1.78;
+}
+.industry h3 { font-size: 1.0625rem; }
+.step-list h4 { font-size: 1.0625rem; }
+.step-list .st-no { color: var(--accent); }
+.profile-card .role-line {
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
+  color: #8ED2F2;
+  line-height: 1.55;
+  text-wrap: balance;
+}
+.profile-head > div:last-child { min-width: 0; }
+.book--feature .bno { color: rgba(255, 255, 255, 0.72); }
+.book .bno { color: #4B5563; }
+
+/* Links, tabs, captions, legacy stat labels ------------------------------- */
+.link-arrow,
+.card .card-foot,
+.filter-tab,
+.archive-card .ac-meta,
+.archive-card .ac-foot,
+.insight-card .ic-foot,
+.insight-row .ic-foot,
+.insight-lead .ic-foot,
+.share-note,
+.stat-band dt,
+.hero-stats dt,
+.hero-stats dd small,
+.assurance-license-sub,
+.book-row .book-row-meta,
+.pull-quote cite {
+  font-size: 0.8125rem;
+}
+.link-arrow,
+.card .card-foot {
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--navy);
+}
+.section--navy .link-arrow { color: #fff; }
+.book-row .book-row-meta { color: #4B5563; }
+
+@media (max-width: 760px) {
+  .eyebrow { font-size: 0.875rem; letter-spacing: 0.1em; }
+  .detail-block h3,
+  .network-band .k { font-size: 0.875rem; }
+  .page-hero .lead { max-width: 100%; }
+  .industry h3 { font-size: 1rem; }
+}
