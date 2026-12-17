@@ -362,14 +362,14 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .nav-desktop {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
 }
 .nav-desktop a {
   position: relative;
-  padding: 8px 11px;
-  font-size: 0.6875rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
+  padding: 8px 12px;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink);
   white-space: nowrap;
@@ -377,14 +377,19 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .nav-desktop a::after {
   content: "";
   position: absolute;
-  left: 14px;
-  right: 14px;
+  left: 12px;
+  right: 12px;
   bottom: 4px;
   height: 1px;
   background: var(--navy);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.35s var(--ease);
+}
+@media (min-width: 1081px) and (max-width: 1200px) {
+  .nav-desktop { gap: 0; }
+  .nav-desktop a { padding: 8px 9px; letter-spacing: 0.04em; }
+  .nav-desktop a::after { left: 9px; right: 9px; }
 }
 .nav-desktop a:hover::after,
 .nav-desktop a[aria-current="page"]::after { transform: scaleX(1); }
@@ -400,7 +405,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
   border: 1px solid var(--line);
   border-radius: 999px;
   background: rgba(11, 25, 44, 0.04);
-  font-size: 0.6875rem;
+  font-size: 0.8125rem;
   font-weight: 600;
   letter-spacing: 0.06em;
   flex: none;
@@ -578,8 +583,8 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
   color: #fff;
 }
 .drawer-nav a .idx {
-  font-size: 0.625rem;
-  letter-spacing: 0.14em;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
   color: var(--accent-3);
   font-weight: 600;
 }
@@ -795,8 +800,8 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 }
 .practice-card:hover { background: #FBFCFE; }
 .practice-card .num {
-  font-size: 0.6875rem;
-  letter-spacing: 0.2em;
+  font-size: 0.8125rem;
+  letter-spacing: 0.14em;
   color: var(--accent);
   font-weight: 600;
   margin-bottom: 26px;
@@ -956,8 +961,8 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 }
 .card:hover { background: #FBFCFE; }
 .card .card-index {
-  font-size: 0.6875rem;
-  letter-spacing: 0.18em;
+  font-size: 0.8125rem;
+  letter-spacing: 0.14em;
   font-weight: 600;
   color: var(--accent);
   margin-bottom: 22px;
@@ -1218,8 +1223,8 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
   min-width: 0;
 }
 .book .bno {
-  font-size: 0.6875rem;
-  letter-spacing: 0.16em;
+  font-size: 0.8125rem;
+  letter-spacing: 0.1em;
   color: var(--muted);
   font-weight: 600;
   margin-bottom: 14px;
@@ -1634,7 +1639,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .share-btn:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
 .share-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .share-btn .share-glyph {
-  font-family: var(--serif, Georgia, serif);
+  font-family: var(--font);
   font-size: 0.9375rem;
   font-weight: 700;
   line-height: 1;
@@ -1896,8 +1901,8 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
   gap: 10px;
 }
 .svc-no {
-  font-size: 0.6875rem;
-  letter-spacing: 0.2em;
+  font-size: 0.8125rem;
+  letter-spacing: 0.12em;
   color: var(--accent);
   font-weight: 600;
 }
@@ -1949,8 +1954,8 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .step-list li:last-child { padding-bottom: 0; }
 .step-list .st-no {
   flex: none;
-  font-size: 0.6875rem;
-  letter-spacing: 0.14em;
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
   color: var(--accent);
   font-weight: 600;
   padding-top: 4px;
@@ -1978,8 +1983,8 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .industry:hover { background: #FBFCFE; }
 .ind-no {
   display: block;
-  font-size: 0.625rem;
-  letter-spacing: 0.16em;
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
   color: var(--muted);
   font-weight: 600;
   margin-bottom: 24px;
@@ -2418,13 +2423,13 @@ body,
   background: var(--brass);
 }
 
-/* Serif editorial accent */
+/* Editorial numeral accent */
 .serif-num,
 .editorial-serif {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-weight: 500;
-  letter-spacing: -0.02em;
+  font-family: var(--font);
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: -0.01em;
 }
 
 /* Hero signature strip (replaces 4-box SaaS stat table) */
@@ -2458,11 +2463,11 @@ body,
   color: rgba(255, 255, 255, 0.6);
 }
 .hero-sig-item .v {
-  font-family: var(--font-serif);
-  font-size: 1.25rem;
+  font-family: var(--font);
+  font-size: 1.125rem;
   font-weight: 600;
   color: #fff;
-  letter-spacing: 0.01em;
+  letter-spacing: 0;
 }
 .hero-sig-sep {
   width: 1px;
@@ -2499,10 +2504,13 @@ body,
   color: rgba(255, 255, 255, 0.92);
 }
 .ed-num {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-family: var(--font);
+  font-style: normal;
+  font-size: clamp(2.25rem, 3.6vw, 3.15rem);
+  font-weight: 600;
   line-height: 1;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
   color: var(--brass);
   margin-bottom: 20px;
 }
@@ -2568,9 +2576,10 @@ body,
   width: auto;
 }
 .assurance-license-num {
-  font-family: var(--font-serif);
-  font-size: clamp(2rem, 3.2vw, 2.75rem);
+  font-family: var(--font);
+  font-size: clamp(1.85rem, 2.9vw, 2.5rem);
   font-weight: 600;
+  letter-spacing: 0.01em;
   color: var(--navy);
   line-height: 1;
 }
@@ -2620,11 +2629,13 @@ body,
   margin: 0 0 26px;
   padding: 4px 0 4px 22px;
   border-left: 2px solid var(--brass);
-  font-family: var(--font-serif);
-  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
-  line-height: 1.45;
+  font-family: var(--font);
+  font-size: clamp(1.25rem, 2vw, 1.65rem);
+  line-height: 1.5;
+  letter-spacing: -0.015em;
+  font-weight: 500;
   color: var(--navy);
-  font-style: italic;
+  font-style: normal;
 }
 .ceo-identity h3 {
   font-size: clamp(1.5rem, 2.2vw, 1.9rem);
@@ -2687,9 +2698,10 @@ body,
   border-top: 3px solid var(--brass-light);
 }
 .book-spotlight .bno {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 1.15rem;
+  font-family: var(--font);
+  font-style: normal;
+  font-size: 1.05rem;
+  font-weight: 600;
   color: var(--brass-light);
   margin-bottom: 18px;
   display: flex;
@@ -2701,9 +2713,10 @@ body,
   margin-bottom: 8px;
 }
 .book-spotlight .title-en {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 1.125rem;
+  font-family: var(--font);
+  font-style: normal;
+  font-size: 1.0625rem;
+  font-weight: 500;
   color: rgba(255, 255, 255, 0.72);
   margin-bottom: 20px;
 }
@@ -2729,11 +2742,12 @@ body,
   padding-left: 14px;
 }
 .book-row .bno-idx {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 1.15rem;
+  font-family: var(--font);
+  font-style: normal;
+  font-size: 1.05rem;
   color: var(--brass);
   font-weight: 600;
+  font-variant-numeric: tabular-nums;
 }
 .book-row h4 {
   font-size: 1.0625rem;
@@ -2925,9 +2939,10 @@ body,
   margin-bottom: 12px;
 }
 .faq-q .fq-idx {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 1.05rem;
+  font-family: var(--font);
+  font-style: normal;
+  font-size: 0.9375rem;
+  letter-spacing: 0.04em;
   color: var(--brass);
   font-weight: 600;
   flex: none;
@@ -3113,7 +3128,6 @@ html[data-lang="zh"] .hero-sub { line-height: 1.95; font-weight: 400; }
 html[data-lang="zh"] .lead { line-height: 1.85; }
 html[data-lang="zh"] .article-body { line-height: 1.95; }
 html[data-lang="zh"] .article-body h2 { margin-top: 1.9em; }
-html[data-lang="zh"] .editorial-quote { font-family: var(--font-serif); }
 
 /* About B — philosophy lexicon & expert network ----------------------------- */
 .split--top { align-items: start; }
@@ -3138,11 +3152,11 @@ html[data-lang="zh"] .editorial-quote { font-family: var(--font-serif); }
   gap: 10px;
 }
 .b-lex .w {
-  font-family: var(--font-serif);
-  font-size: 1.4rem;
+  font-family: var(--font);
+  font-size: 1.25rem;
   font-weight: 600;
-  letter-spacing: -0.01em;
-  line-height: 1.1;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
   color: var(--navy);
 }
 .b-lex .w b { color: var(--brass); font-weight: 600; }
@@ -3248,14 +3262,16 @@ html[data-lang="zh"] .editorial-quote { font-family: var(--font-serif); }
 .lec-head {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) minmax(0, 0.62fr);
-  gap: 6px clamp(16px, 3vw, 44px);
+  gap: 6px clamp(14px, 2.2vw, 32px);
   align-items: baseline;
 }
 .lec-num {
-  font-family: var(--font-serif);
-  font-size: 0.9375rem;
+  font-family: var(--font);
+  font-size: clamp(1.0625rem, 1.5vw, 1.375rem);
   font-weight: 600;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.03em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
   color: var(--brass);
 }
 .lec-head h3 {
@@ -3266,9 +3282,11 @@ html[data-lang="zh"] .editorial-quote { font-family: var(--font-serif); }
 .lec-role {
   justify-self: end;
   text-align: right;
-  font-family: var(--font-serif);
-  font-size: clamp(0.9375rem, 1.3vw, 1.0625rem);
-  font-style: italic;
+  font-family: var(--font);
+  font-size: clamp(0.875rem, 1.15vw, 1rem);
+  font-style: normal;
+  font-weight: 500;
+  letter-spacing: -0.01em;
   line-height: 1.45;
   color: var(--meta);
 }
@@ -3287,10 +3305,11 @@ html[data-lang="zh"] .editorial-quote { font-family: var(--font-serif); }
   margin-bottom: 10px;
 }
 .lec-courses h4 {
-  font-family: var(--font-serif);
-  font-size: clamp(1.3rem, 2.1vw, 1.7rem);
+  font-family: var(--font);
+  font-size: clamp(1.25rem, 1.9vw, 1.6rem);
   font-weight: 600;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
   color: var(--navy);
 }
 .lec-meta {
@@ -3343,18 +3362,20 @@ html[data-lang="zh"] .editorial-quote { font-family: var(--font-serif); }
   border-bottom: 1px solid var(--line);
 }
 .lec-topics .n {
-  font-size: 0.625rem;
+  font-family: var(--font);
+  font-size: 0.9375rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.05em;
+  font-variant-numeric: tabular-nums;
   color: var(--brass);
 }
 .lec-topics p {
-  font-family: var(--font-serif);
-  font-size: clamp(1.05rem, 1.65vw, 1.35rem);
-  line-height: 1.45;
+  font-family: var(--font);
+  font-size: clamp(1rem, 1.45vw, 1.1875rem);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.5;
   color: var(--ink);
-  font-variant-numeric: lining-nums;
-  font-feature-settings: "lnum" 1, "pnum" 1;
 }
 
 .lec-foot {
