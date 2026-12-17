@@ -1197,6 +1197,14 @@
       if (DICT[altKey]) alts[n2].setAttribute("alt", t(altKey));
     }
 
+    /* destinations that differ per language: data-href-ko / -en / -zh */
+    var spots = document.querySelectorAll("[data-href-ko]");
+    for (var h = 0; h < spots.length; h++) {
+      var link = spots[h];
+      var dest = link.getAttribute("data-href-" + current) || link.getAttribute("data-href-ko");
+      if (dest) link.setAttribute("href", dest);
+    }
+
     var labels = document.querySelectorAll("[data-i18n-aria]");
     for (var k = 0; k < labels.length; k++) {
       var la = labels[k];
