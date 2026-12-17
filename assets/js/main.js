@@ -107,14 +107,29 @@
   }
 
   /* ---- share targets & ?post= deep links ----------------------------- */
+  var SITE_ORIGIN = "https://tscbgroup.com";
   var shareLinks = $$("[data-share]");
   var shareHost = "";
   var canon = doc.querySelector('link[rel="canonical"]');
   if (canon && canon.href) shareHost = canon.href.split("#")[0].split("?")[0];
 
+  /* An article with a generated share page (insight-b/<slug>/, see
+     tools/build_share_pages.py) is shared through that address so the
+     preview carries the article's own title and diagram. Anything not in
+     the map keeps the ?post= link, which always resolves. */
+  function sharePathFor(id) {
+    var paths = window.TSCB_SHARE_PATHS || {};
+    if (!id || !Object.prototype.hasOwnProperty.call(paths, id)) return "";
+    return paths[id] || "";
+  }
+
   function shareUrl(id) {
-    var base = shareHost || (window.location.origin + window.location.pathname);
     var l = lang();
+    var path = sharePathFor(id);
+    if (path) {
+      return SITE_ORIGIN + path + (l === "ko" ? "" : "?lang=" + l);
+    }
+    var base = shareHost || (window.location.origin + window.location.pathname);
     return base + "?post=" + encodeURIComponent(id) + (l === "ko" ? "" : "&lang=" + l);
   }
 
