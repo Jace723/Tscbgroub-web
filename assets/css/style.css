@@ -1596,6 +1596,20 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
   margin: 22px 0 8px;
   -webkit-overflow-scrolling: touch;
 }
+.article-body .art-refs {
+  margin: 14px 0 4px;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: #475569;
+}
+.article-body .art-refs ul { padding-left: 1.1em; }
+.article-body .art-refs li { margin-bottom: 5px; }
+.article-body .art-refs a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  word-break: break-all;
+}
 .article-body .table-wrap + .art-source { margin-top: 0; }
 .article-body .art-table + .art-source { margin-top: 0; }
 @media (max-width: 640px) {
