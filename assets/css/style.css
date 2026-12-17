@@ -3583,10 +3583,9 @@ html[data-lang="zh"] .lec-topics p { line-height: 1.5; }
 .step-list .st-no { color: var(--accent); }
 .profile-card .role-line {
   font-size: 0.875rem;
-  letter-spacing: 0.08em;
+  letter-spacing: 0;
   color: #8ED2F2;
   line-height: 1.55;
-  text-wrap: balance;
 }
 .profile-head > div:last-child { min-width: 0; }
 .book--feature .bno { color: rgba(255, 255, 255, 0.72); }
