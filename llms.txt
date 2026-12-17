@@ -1,0 +1,61 @@
+# The Solution Company B (더솔루션컴퍼니비)
+
+> The Solution Company B (TSCB; Korean: (주)더솔루션컴퍼니비; Chinese: 解决方案公司B) is a Korean strategy and assurance consultancy founded in 2014. It is a UK AccountAbility-licensed AA1000 Assurance Provider (License No. 001-039) whose assurance is led by an ACSAP-certified practitioner, and it combines AA1000AS third-party assurance of sustainability reports and supply-chain ESG advisory with AI-era business model and marketing strategy (AEO·GEO). CEO: Jace Shim (심준규, 沈俊圭), PhD in Business Administration and adjunct professor at Inha University.
+
+더솔루션컴퍼니비(The Solution Company B, TSCB)는 2014년 설립한 글로벌 전략·검증 자문사다. 영국 AccountAbility의 AA1000 검증기관 라이선스(No. 001-039)와 ACSAP 인증을 보유하고, 지속가능경영보고서 AA1000AS 제3자 검증·공급망 ESG 자문과 AI 시대 비즈니스 모델·마케팅(AEO·GEO) 전략, 임직원 역량강화 교육을 하나의 라인으로 제공한다. 사이트는 한국어·영어·중국어(中文) 3개 언어를 지원한다.
+
+## 회사 개요 (Company overview)
+- 법인명: (주)더솔루션컴퍼니비 · 영문 The Solution Company B (TSCB) · 중국어 解决方案公司B
+- 설립: 2014년 · 본사: 경기도 안양시 · 글로벌 거점: 영국·중국·중앙아시아
+- 대표이사 겸 대표 컨설턴트: 심준규 (Jace Shim, 沈俊圭) — 경영학 박사, University of Liverpool MBA, 인하대학교 경영학과 겸임교수
+- 철학: B로 시작하는 여섯 단어 — Basic, Best, Beyond, Blueprint, Blessed, Be
+- 전문가: 국내외 전문가 집단이 산업·기능별 모듈로 한 과제에 필요한 만큼 참여
+
+## 검증 자격·인증 (Assurance credentials)
+- AA1000 Licensed Assurance Provider — License No. 001-039, AccountAbility (영국). AA1000 표준을 제정한 AccountAbility가 부여하는 검증기관 라이선스.
+- ACSAP (AccountAbility Certified Sustainability Assurance Practitioner) — AccountAbility가 검증 실무자의 전문성과 윤리적 독립성을 심사해 부여하는 국제 공인 지속가능성 검증 전문가 자격. 당사 검증은 ACSAP 자격을 보유한 전문가가 총괄한다.
+- AA1000AS 제3자 검증: 지속가능경영보고서 검증, 영문 보고서·글로벌 공급망 대응, 검증 의견서 발행.
+
+## 핵심 서비스 (Core services)
+- [ESG 전략 및 AA1000AS 검증](https://tscbgroup.com/what-we-do): 지속가능경영 전략·중장기 로드맵, 지속가능경영보고서 작성 지원, AA1000AS 제3자 검증, 공급망 ESG 실사·평가, ESG 공시·금융 대응, 임직원 교육.
+- [AI 시대 비즈니스 모델·마케팅 컨설팅](https://tscbgroup.com/what-we-do): AI가 고객의 선택을 중개하는 구조를 전제로 사업 포트폴리오·수익 모델 재설계, AEO·GEO 기반 콘텐츠·인용 전략, AI 검색 가시성 진단(3C-AI·VRIO-D·STQP·E-E-A-T-C), 업무 자동화와 조직 운영 전환.
+- [임직원 역량강화 교육 및 워크숍](https://tscbgroup.com/what-we-do): ESG 역량강화 교육, AI 리터러시·실무 워크숍, 경영진 전략 세미나, AEO·GEO 실무 워크시트 교육, 기업 맞춤 교재·케이스 개발.
+- 진행 방식: 진단 → 공동 설계 → 내재화·검증. 10개 모듈화 산업 영역(비즈니스 전략, ESG 경영전략, 마케팅 전략, AI 도입·경쟁전략, 시스템 구축·운영, 의료·건강, 문화·예술, 인적자원 관리, 자산 컨설팅, 스포츠 마케팅).
+
+## 대표 (CEO)
+- 심준규 (Jace Shim, 沈俊圭): 더솔루션컴퍼니비 대표이사 겸 대표 컨설턴트. 경영학 박사, University of Liverpool MBA(영국), 인하대학교 경영학과 겸임교수. 공급망 ESG와 지속가능경영 검증, 리테일·유통 비즈니스 전략, AI 시대 비즈니스 모델과 AEO·GEO 전략을 연구한다.
+- 저서 9종(2015~2026): 『AI 승자독식』(Winner Takes the Answer, 2026), 『타겟머니』(Target Money, 2026), 『비즈니스 모델 혁신』(2026), 『AI 마케팅 패러다임』(2026), 『스테이블코인 부의 기회』(2026), 『그린북 THE GREEN BOOK』(2025), 『녹색금융으로 읽는 ESG 이야기』(2025), 『실천으로 완성하는 ESG 전략』(2024), 『FVS 마케팅』(2015).
+- 개인 사이트·연구 아카이브: https://jaceshim.com/ · [jaceshim.com/llms.txt](https://jaceshim.com/llms.txt) (프레임워크 원문 정의, DOI 논문, 저서와 인용 안내)
+
+## 주요 페이지 (Key pages)
+- [홈](https://tscbgroup.com/): ESG 제3자 검증과 AI 시대 경영 전략 자문 — 회사·자격·저서·인사이트 요약
+- [회사 소개 (ABOUT B)](https://tscbgroup.com/about): 철학, WHY B 4대 강점, 대표 약력·학력·연구·강의, 저서 목록
+- [사업 영역 (WHAT WE DO)](https://tscbgroup.com/what-we-do): 서비스 3개 영역, 진행 방식, 산업 모듈 10개
+- [INSIGHT B](https://tscbgroup.com/insight-b): 칼럼·인사이트 아카이브 (ESG, AI·AEO·GEO, 비즈니스 모델링)
+- [FAQ · 자문 가이드](https://tscbgroup.com/faq): ESG·AA1000AS, 비즈니스 모델, 마케팅 전략 3개 분야 12문항과 비교 가이드
+- [문의 (CONTACT)](https://tscbgroup.com/contact): info@tscbgroup.com · +82 (0)70 7743 0723 · 경기도 안양시 동안구 인덕원로24번길 17-1
+
+## INSIGHT B 아카이브
+2015년부터 2026년까지 142편(2026-12-17 기준: ESG 110, AI·AEO·GEO 27, 비즈니스 모델링 5). 각 칼럼은 `https://tscbgroup.com/insight-b?post=<slug>`로 바로 열린다. 전체 목록은 [INSIGHT B](https://tscbgroup.com/insight-b)에 있다.
+
+- [AEO 실전 가이드: 인용 격차를 없애는 4대 전략 프레임워크](https://tscbgroup.com/insight-b?post=aeo-geo-frameworks-practical-guide): AI 검색 시대 인용 격차를 다루는 3C-AI·VRIO-D·STQP·E-E-A-T-C 실전 적용.
+- [3C-AI 모형이란? AI 시대 경쟁자를 다시 찾는 법](https://tscbgroup.com/insight-b?post=3c-ai-model-story) · [VRIO-D 모형이란? 내 강점이 고객 눈에 보이게 만드는 법](https://tscbgroup.com/insight-b?post=vrio-d-model-story) · [STQP 모형이란? 고객의 질문으로 포지셔닝하는 법](https://tscbgroup.com/insight-b?post=stqp-model-story): 『AI 승자독식』의 전략 모형 해설.
+- [인구 소멸과 2030년 기업 경영의 변곡점](https://tscbgroup.com/insight-b?post=population-decline-2030-business-inflection): 인구 구조 전환이 바꾸는 기업 전략.
+- [부동산 불패신화의 종언과 기업·자산가의 자본 배분 전환](https://tscbgroup.com/insight-b?post=end-of-real-estate-myth-capital-allocation)
+- [직원 6명의 역설, 1인당 몇 개의 AI를 고용하고 있는가](https://tscbgroup.com/insight-b?post=agentic-ai-multiplier-year-end): 에이전틱 AI와 일의 구조.
+- [클릭 없는 AI 검색 시대, 언론과 기업 콘텐츠의 생존 전략](https://tscbgroup.com/insight-b?post=business-insider-traffic-shift)
+- [AI를 막았더니 절반이 0점, 자소서까지 없앤 기업들의 속내](https://tscbgroup.com/insight-b?post=ai-hiring-zero-score-verification-2026)
+- [매출은 늘었는데 비상경영, 주 4일제를 꺼낸 1조 기업의 선택](https://tscbgroup.com/insight-b?post=daedong-temporary-4day-workweek-2026)
+- [고과 한 등급에 수억 원, 왜 성과급이 클수록 조직은 시끄러워질까](https://tscbgroup.com/insight-b?post=year-end-bonus-gap-kpi-transparency-2026)
+- [원화 스테이블코인 법제화 FAQ, 은행 과반 컨소시엄과 15% 출자 한도를 실무 관점에서 정리하다](https://tscbgroup.com/insight-b?post=krw-stablecoin-law-faq-2026)
+
+## FAQ 아카이브
+- [FAQ · 자문 가이드](https://tscbgroup.com/faq): `ESG · AA1000AS` / `Business Model` / `Marketing Strategy` 3개 탭. AA1000AS 제3자 검증의 필요성과 기업 자체 선언과의 차이, ACSAP 인증의 의미, 보고서 작성 자문과 제3자 검증의 병행 가능성, AI 검색에서 추천되지 않는 이유, 『AI 승자독식』 4대 전략 프레임워크, AEO·GEO 자문과 일반 마케팅 대행의 차이 등 12문항.
+
+## 관련 채널
+- [jaceshim.com](https://jaceshim.com/): 대표 심준규의 개인 사이트 — 프레임워크, DOI 논문, 저서
+- [LinkedIn](https://www.linkedin.com/company/the-solution-company-b) · [Facebook](https://www.facebook.com/tscbin)
+- [Sitemap](https://tscbgroup.com/sitemap.xml)
+
+## English
+The Solution Company B (TSCB) is a Korean strategy and assurance consultancy founded in 2014 in Anyang, Gyeonggi-do. It holds the UK AccountAbility AA1000 Licensed Assurance Provider license (No. 001-039) and its assurance work is led by an ACSAP-certified sustainability assurance practitioner. Services: (1) ESG strategy and AA1000AS third-party assurance of sustainability reports, supply-chain ESG assessment and disclosure support; (2) AI-era business model and marketing consulting, including AEO·GEO strategy and AI search visibility diagnosis using the 3C-AI, VRIO-D, STQP and E-E-A-T-C frameworks; (3) executive and employee training and workshops. CEO Jace Shim (심준규, 沈俊圭) holds a PhD in Business Administration, an MBA from the University of Liverpool, and is adjunct professor of business administration at Inha University. Key pages: [About](https://tscbgroup.com/about) · [What we do](https://tscbgroup.com/what-we-do) · [INSIGHT B archive](https://tscbgroup.com/insight-b) · [FAQ](https://tscbgroup.com/faq) · [Contact](https://tscbgroup.com/contact). The site is also available in Korean and Chinese. For the CEO's frameworks, papers and books, see [jaceshim.com/llms.txt](https://jaceshim.com/llms.txt).

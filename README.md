@@ -14,7 +14,8 @@ work/tscbgroup-web/
 ├─ favicon.svg           파비콘 원본(B 벡터 — 글꼴 불필요)
 ├─ favicon.ico           16·32·48·64·128·256 멀티 아이콘
 ├─ favicon-{16,32,48,96,192}x*.png, apple-touch-icon.png
-├─ robots.txt
+├─ robots.txt            일반 검색봇·AI 크롤러 허용 명시
+├─ llms.txt              AI 검색·인용용 사이트 요약(개요·자격·서비스·주요 페이지·아카이브)
 ├─ sitemap.xml
 ├─ assets/
 │  ├─ css/style.css      디자인 시스템 전체(토큰·레이아웃·컴포넌트·반응형)
