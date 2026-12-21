@@ -13,11 +13,15 @@ them. Every article now lives in the INSIGHT B archive
     https://tscbgroup.com/insight-b?post=<slug>
 
 For each archive entry whose `url` field still points at /single-post/...
-this script writes
+this script writes both
 
-    single-post/<old-path>/index.html
+    single-post/<old-path>.html          (served at the exact old URL, HTTP 200)
+    single-post/<old-path>/index.html    (served with a trailing slash)
 
 a small page that immediately sends the visitor to the INSIGHT B reader.
+GitHub Pages serves `<name>.html` at the extensionless `<name>` URL (the
+same way /insight-b and /about work), so the cited URLs that carry no
+trailing slash answer 200 directly instead of a 301 redirect.
 It carries the meta refresh (works without JavaScript), a
 window.location.replace call (keeps ?lang=), a canonical link to the new
 address and a visible fallback link.
@@ -122,36 +126,50 @@ def build(check: bool) -> int:
         seen[old_path] = slug
         pages[old_path] = page_html(post, old_path)
 
+    def outputs(old_path: str) -> list[str]:
+        parts = old_path.split("/")
+        return [
+            os.path.join(OUT_DIR, *parts[:-1], parts[-1] + ".html"),
+            os.path.join(OUT_DIR, *parts, "index.html"),
+        ]
+
     changed, stale = [], []
     for old_path, markup in pages.items():
-        target = os.path.join(OUT_DIR, *old_path.split("/"), "index.html")
-        current = None
-        if os.path.exists(target):
-            with open(target, encoding="utf-8") as fh:
-                current = fh.read()
-        if current != markup:
-            changed.append(old_path)
-            if not check:
-                os.makedirs(os.path.dirname(target), exist_ok=True)
-                with open(target, "w", encoding="utf-8", newline="\n") as fh:
-                    fh.write(markup)
+        for target in outputs(old_path):
+            current = None
+            if os.path.exists(target):
+                with open(target, encoding="utf-8") as fh:
+                    current = fh.read()
+            if current != markup:
+                if old_path not in changed:
+                    changed.append(old_path)
+                if not check:
+                    os.makedirs(os.path.dirname(target), exist_ok=True)
+                    with open(target, "w", encoding="utf-8", newline="\n") as fh:
+                        fh.write(markup)
 
     if os.path.isdir(OUT_DIR):
-        generated_indices = set()
-        for dirpath, _dirnames, filenames in os.walk(OUT_DIR):
-            if "index.html" not in filenames:
-                continue
-            index = os.path.join(dirpath, "index.html")
-            with open(index, encoding="utf-8") as fh:
-                head = fh.read(400)
-            if MARKER not in head:
-                continue
-            rel = os.path.relpath(dirpath, OUT_DIR).replace(os.sep, "/")
-            generated_indices.add(rel)
-            if rel not in pages:
+        expected = {os.path.normpath(t) for p in pages for t in outputs(p)}
+        for dirpath, _dirnames, filenames in os.walk(OUT_DIR, topdown=False):
+            for name in filenames:
+                if not (name == "index.html" or name.endswith(".html")):
+                    continue
+                path = os.path.join(dirpath, name)
+                if os.path.normpath(path) in expected:
+                    continue
+                with open(path, encoding="utf-8") as fh:
+                    head = fh.read(400)
+                if MARKER not in head:
+                    continue
+                rel = os.path.relpath(path, OUT_DIR).replace(os.sep, "/")
                 stale.append(rel)
                 if not check:
-                    shutil.rmtree(dirpath)
+                    os.remove(path)
+            if not check and os.path.normpath(dirpath) != os.path.normpath(OUT_DIR):
+                try:
+                    os.rmdir(dirpath)  # only removes empty, stale directories
+                except OSError:
+                    pass
 
     print(f"single-post redirects: {len(pages)} pages, {len(changed)} changed, {len(stale)} stale")
     if check:
