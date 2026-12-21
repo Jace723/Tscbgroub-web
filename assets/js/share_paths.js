@@ -10,6 +10,7 @@ window.TSCB_SHARE_PATHS = {
 "3c-ai-model-story": "/insight-b/3c-ai-model-story/",
 "aeo-geo-frameworks-practical-guide": "/insight-b/aeo-geo-frameworks-practical-guide/",
 "agentic-ai-multiplier-year-end": "/insight-b/agentic-ai-multiplier-year-end/",
+"ai-agent-organization-governance-2026": "/insight-b/ai-agent-organization-governance-2026/",
 "ai-hiring-zero-score-verification-2026": "/insight-b/ai-hiring-zero-score-verification-2026/",
 "ai-token-economy-b2b-pricing-2026": "/insight-b/ai-token-economy-b2b-pricing-2026/",
 "business-insider-traffic-shift": "/insight-b/business-insider-traffic-shift/",
