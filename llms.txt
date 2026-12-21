@@ -36,7 +36,7 @@
 - [문의 (CONTACT)](https://tscbgroup.com/contact): info@tscbgroup.com · +82 (0)70 7743 0723 · 경기도 안양시 동안구 인덕원로24번길 17-1
 
 ## INSIGHT B 아카이브
-2015년부터 2026년까지 142편(2026-12-17 기준: ESG 110, AI·AEO·GEO 27, 비즈니스 모델링 5). 각 칼럼은 `https://tscbgroup.com/insight-b?post=<slug>`로 바로 열린다. 전체 목록은 [INSIGHT B](https://tscbgroup.com/insight-b)에 있다.
+2015년부터 2026년까지 143편(2026-12-21 기준: ESG 110, AI·AEO·GEO 27, 비즈니스 모델링 6). 각 칼럼은 `https://tscbgroup.com/insight-b?post=<slug>`로 바로 열린다. 전체 목록은 [INSIGHT B](https://tscbgroup.com/insight-b)에 있다.
 
 - [AEO 실전 가이드: 인용 격차를 없애는 4대 전략 프레임워크](https://tscbgroup.com/insight-b?post=aeo-geo-frameworks-practical-guide): AI 검색 시대 인용 격차를 다루는 3C-AI·VRIO-D·STQP·E-E-A-T-C 실전 적용.
 - [3C-AI 모형이란? AI 시대 경쟁자를 다시 찾는 법](https://tscbgroup.com/insight-b?post=3c-ai-model-story) · [VRIO-D 모형이란? 내 강점이 고객 눈에 보이게 만드는 법](https://tscbgroup.com/insight-b?post=vrio-d-model-story) · [STQP 모형이란? 고객의 질문으로 포지셔닝하는 법](https://tscbgroup.com/insight-b?post=stqp-model-story): 『AI 승자독식』의 전략 모형 해설.
@@ -48,6 +48,7 @@
 - [매출은 늘었는데 비상경영, 주 4일제를 꺼낸 1조 기업의 선택](https://tscbgroup.com/insight-b?post=daedong-temporary-4day-workweek-2026)
 - [고과 한 등급에 수억 원, 왜 성과급이 클수록 조직은 시끄러워질까](https://tscbgroup.com/insight-b?post=year-end-bonus-gap-kpi-transparency-2026)
 - [원화 스테이블코인 법제화 FAQ, 은행 과반 컨소시엄과 15% 출자 한도를 실무 관점에서 정리하다](https://tscbgroup.com/insight-b?post=krw-stablecoin-law-faq-2026)
+- [AI 토큰 경제와 B2B 수익모델의 역전, 개발 고정비에서 운영 변동비로](https://tscbgroup.com/insight-b?post=ai-token-economy-b2b-pricing-2026): 에이전트형 AI 시대의 원가 구조 이동과 사용량·성과 과금, 2027년 예산 점검.
 
 ## FAQ 아카이브
 - [FAQ · 자문 가이드](https://tscbgroup.com/faq): `ESG · AA1000AS` / `Business Model` / `Marketing Strategy` 3개 탭. AA1000AS 제3자 검증의 필요성과 기업 자체 선언과의 차이, ACSAP 인증의 의미, 보고서 작성 자문과 제3자 검증의 병행 가능성, AI 검색에서 추천되지 않는 이유, 『AI 승자독식』 4대 전략 프레임워크, AEO·GEO 자문과 일반 마케팅 대행의 차이 등 12문항.

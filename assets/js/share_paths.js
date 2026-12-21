@@ -11,6 +11,7 @@ window.TSCB_SHARE_PATHS = {
 "aeo-geo-frameworks-practical-guide": "/insight-b/aeo-geo-frameworks-practical-guide/",
 "agentic-ai-multiplier-year-end": "/insight-b/agentic-ai-multiplier-year-end/",
 "ai-hiring-zero-score-verification-2026": "/insight-b/ai-hiring-zero-score-verification-2026/",
+"ai-token-economy-b2b-pricing-2026": "/insight-b/ai-token-economy-b2b-pricing-2026/",
 "business-insider-traffic-shift": "/insight-b/business-insider-traffic-shift/",
 "daedong-temporary-4day-workweek-2026": "/insight-b/daedong-temporary-4day-workweek-2026/",
 "eeat-c-citability-geo-content": "/insight-b/eeat-c-citability-geo-content/",
