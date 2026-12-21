@@ -55,6 +55,11 @@ work/tscbgroup-web/
 - 홈의 인사이트 카드 3개는 `insight-b.html?post=<id>`로 바로 연결됩니다.
 - 페이스북·링크드인 미리보기는 정적 `og:` 태그를 읽으므로 사이트 공통 문구(INSIGHT B)로 표시됩니다. 글별 제목 미리보기가 필요하면 칼럼별 정적 페이지를 생성해야 합니다.
 
+## 옛 Wix 주소 (`/single-post/...`) 리다이렉트
+
+- 이전 Wix 시절 주소 `https://www.tscbgroup.com/single-post/<slug>`로 들어오는 옛 인용 링크(위키백과·브런치·AI 검색 색인 등)는 `single-post/<옛 경로>/index.html` 정적 페이지가 즉시 `https://tscbgroup.com/insight-b?post=<slug>`로 보냅니다. `meta refresh`, `window.location.replace`(`?lang=` 유지), `canonical`, 안내 링크를 함께 둡니다.
+- 대상 목록은 `assets/js/insights_archive.js`의 각 글 `url` 필드에서 만듭니다. 글을 추가·수정한 뒤 `python3 tools/build_single_post_redirects.py`로 다시 생성하고 `single-post/`를 함께 커밋합니다. (`--check`는 변경·잔여 페이지가 있으면 exit 1)
+
 ## 문의 폼 (info@tscbgroup.com)
 
 두 개의 경로를 함께 제공합니다.
