@@ -500,6 +500,69 @@
       zh: "战略不止于会议室。诊断从现场开始，鉴证从数据开始。"
     },
 
+    /* ---- ABOUT : research papers --------------------------------------- */
+    "about.res.tag": { ko: "연구", en: "RESEARCH", zh: "研究" },
+    "about.res.title": {
+      ko: "ESG와 AI 시대의 경영 연구",
+      en: "Research on ESG and management in the age of AI",
+      zh: "ESG 与 AI 时代的经营研究"
+    },
+    "about.res.lead": {
+      ko: "지속가능경영 검증과 AI 시대의 경쟁 전략을 다룬 워킹페이퍼 가운데 네 편을 골랐습니다. 각 논문의 원문 PDF와 DOI는 개인 연구 아카이브에서 볼 수 있습니다.",
+      en: "Four working papers on sustainability assurance and strategy in the age of AI. Full-text PDFs and DOIs are available in the research archive at jaceshim.com.",
+      zh: "精选四篇探讨可持续发展鉴证与 AI 时代竞争战略的工作论文。各篇论文的原文 PDF 与 DOI 可在 jaceshim.com 的研究档案中查看。"
+    },
+    "about.res.1.tag": { ko: "ESG · 검증시장", en: "ESG · Assurance market", zh: "ESG · 鉴证市场" },
+    "about.res.1.title": {
+      ko: "한국 지속가능성 공시와 제3자 검증시장의 제도 설계",
+      en: "Designing South Korea’s Sustainability Assurance Market",
+      zh: "韩国可持续披露与第三方鉴证市场的制度设计"
+    },
+    "about.res.1.d": {
+      ko: "지속가능성 공시가 법정 사업보고서로 편입될 때 누가 검증시장에 진입하고 어떤 증거와 책임을 요구받아야 하는지 분석합니다. 금융위원회 2026년 7월 정책안과 ISSA 5000·AA1000, 해외 제도를 비교해 직역 중립적 등록·감독과 공급사 증거의 조건부 재사용을 제안합니다.",
+      en: "Who should be allowed to sign statutory sustainability assurance in Korea, and what evidence and liability should they carry? Comparing the Financial Services Commission’s July 2026 roadmap with ISSA 5000 and the AA1000 series, the paper proposes profession-neutral registration and supervision, and conditional reuse of supplier evidence.",
+      zh: "分析可持续披露被纳入法定事业报告后，谁可以进入验证市场、要承担怎样的证据与责任。比较金融委员会 2026 年 7 月政策方案与 ISSA 5000、AA1000 及海外制度，提出职业中立的登记与监管、供应链证据的条件性复用。"
+    },
+    "about.res.1.doi": { ko: "DOI 10.5281/zenodo.24667747", en: "DOI 10.5281/zenodo.24667749", zh: "DOI 10.5281/zenodo.24667749" },
+    "about.res.1.link": { ko: "논문 보기", en: "Read the paper", zh: "查看论文" },
+    "about.res.2.tag": { ko: "ESG · AI", en: "ESG · AI", zh: "ESG · AI" },
+    "about.res.2.title": {
+      ko: "Answer-washing: How Generative AI Distorts Corporate ESG Information Without Corporate Intent",
+      en: "Answer-washing: How Generative AI Distorts Corporate ESG Information Without Corporate Intent",
+      zh: "Answer-washing: How Generative AI Distorts Corporate ESG Information Without Corporate Intent"
+    },
+    "about.res.2.d": {
+      ko: "생성형 AI가 답을 만드는 과정에서 기업의 의도와 무관하게 ESG 정보가 원문에서 벗어나는 현상을 ‘앤서워싱’으로 정의하고, 과장·누락·고착·날조·혼동·보증 부풀리기 여섯 유형과 탐지 프로토콜을 제안합니다.",
+      en: "It defines answer-washing as the distortion of a company’s ESG information that arises when generative AI composes an answer, independent of the company’s intent, and sets out six types and a detection protocol.",
+      zh: "把生成式 AI 在生成答案的过程中、与企业意图无关地让 ESG 信息偏离原文的现象定义为“答案洗白”，并提出夸大、遗漏、固化、捏造、混淆、保证膨胀六种类型与检测流程。"
+    },
+    "about.res.2.link": { ko: "논문 보기", en: "Read the paper", zh: "查看论文" },
+    "about.res.3.tag": { ko: "ESG · AI", en: "ESG · AI", zh: "ESG · AI" },
+    "about.res.3.title": {
+      ko: "The A²C² Model: Conditions for Trustworthy ESG Information in Generative AI Answers",
+      en: "The A²C² Model: Conditions for Trustworthy ESG Information in Generative AI Answers",
+      zh: "The A²C² Model: Conditions for Trustworthy ESG Information in Generative AI Answers"
+    },
+    "about.res.3.d": {
+      ko: "기업 ESG 정보가 생성형 AI 답변에 충실히 재현되기 위한 진정성·검증·일관성·최신성 네 조건을 생산→검증→유통→검색 순서로 정의하고, 16개 지표의 소스 감사 도구와 다섯 가지 명제를 제시합니다.",
+      en: "Four sequential conditions — Authenticity, Assurance, Consistency and Currency — for corporate ESG information to be represented faithfully in generative AI answers, with a 16-indicator source audit tool and five propositions.",
+      zh: "按生产→验证→流通→检索的顺序，定义企业 ESG 信息在生成式 AI 答案中被忠实再现的四个条件——真实性、验证、一致性、时效性，并给出 16 项指标的来源审计工具与五条命题。"
+    },
+    "about.res.3.link": { ko: "논문 보기", en: "Read the paper", zh: "查看论文" },
+    "about.res.4.tag": { ko: "AI · GEO 전략", en: "AI · GEO strategy", zh: "AI · GEO 战略" },
+    "about.res.4.title": {
+      ko: "Winner Takes the Answer: Adapting Four Strategy Frameworks for Generative Engine Optimization",
+      en: "Winner Takes the Answer: Adapting Four Strategy Frameworks for Generative Engine Optimization",
+      zh: "Winner Takes the Answer: Adapting Four Strategy Frameworks for Generative Engine Optimization"
+    },
+    "about.res.4.d": {
+      ko: "3C-AI, VRIO-D, STQP, E-E-A-T-C 네 전략 모형을 생성형 엔진 최적화(GEO)에 맞게 응용하고, 이를 하나의 순환으로 묶어 기업의 실제 경쟁력과 AI 답변이 전하는 경쟁력 사이의 인용 격차를 좁히는 방법을 다룹니다.",
+      en: "Applies the 3C-AI, VRIO-D, STQP and E-E-A-T-C models to generative engine optimization and loops them into a single cycle, narrowing the citation gap between a company’s real competitiveness and the competitiveness its AI answers convey.",
+      zh: "把 3C-AI、VRIO-D、STQP、E-E-A-T-C 四个战略模型应用到生成式引擎优化（GEO），并把它们串成一个循环，缩小企业真实竞争力与 AI 答案所传达竞争力之间的“引用差距”。"
+    },
+    "about.res.4.link": { ko: "논문 보기", en: "Read the paper", zh: "查看论文" },
+    "about.res.archive": { ko: "연구 아카이브 전체 보기", en: "Browse the full research archive", zh: "浏览全部研究档案" },
+
     /* ---- ABOUT : lectures & keynotes ----------------------------------- */
     "about.lec.tag": { ko: "강의 · 강연", en: "Academic & Lectures", zh: "大学课程与演讲" },
     "about.lec.title": {

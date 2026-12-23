@@ -29,7 +29,7 @@
 
 ## 주요 페이지 (Key pages)
 - [홈](https://tscbgroup.com/): ESG 제3자 검증과 AI 시대 경영 전략 자문 — 회사·자격·저서·인사이트 요약
-- [회사 소개 (ABOUT B)](https://tscbgroup.com/about): 철학, WHY B 4대 강점, 대표 약력·학력·연구·강의, 저서 목록
+- [회사 소개 (ABOUT B)](https://tscbgroup.com/about): 철학, WHY B 4대 강점, 대표 약력·학력·연구·강의, 저서 목록, 핵심 연구 4편 요약과 jaceshim.com 원문·DOI 링크
 - [사업 영역 (WHAT WE DO)](https://tscbgroup.com/what-we-do): 서비스 3개 영역, 진행 방식, 산업 모듈 10개
 - [INSIGHT B](https://tscbgroup.com/insight-b): 칼럼·인사이트 아카이브 (ESG, AI·AEO·GEO, 비즈니스 모델링)
 - [FAQ · 자문 가이드](https://tscbgroup.com/faq): ESG·AA1000AS, 비즈니스 모델, 마케팅 전략 3개 분야 12문항과 비교 가이드

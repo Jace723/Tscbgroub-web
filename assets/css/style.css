@@ -3257,7 +3257,7 @@ html[data-lang="zh"] .article-body h2 { margin-top: 1.9em; }
 .profile-card .role-line { position: relative; z-index: 1; }
 
 /* About B — lectures & keynotes -------------------------------------------- */
-#who, #books, #lectures { scroll-margin-top: calc(var(--header-h) + 16px); }
+#who, #books, #research, #lectures { scroll-margin-top: calc(var(--header-h) + 16px); }
 
 .link-arrow-row {
   display: flex;
@@ -3424,6 +3424,75 @@ html[data-lang="zh"] .lec-topics p { line-height: 1.5; }
   .lec-course-top { margin-bottom: 8px; }
   .lec-meta { letter-spacing: 0.09em; }
   .lec-foot { align-items: flex-start; flex-direction: column; }
+}
+
+/* About B — research papers ------------------------------------------------ */
+.res-list {
+  margin-top: clamp(30px, 4vw, 50px);
+  border-bottom: 1px solid var(--line);
+}
+.res-item {
+  display: grid;
+  grid-template-columns: minmax(0, 0.32fr) minmax(0, 1fr);
+  gap: 6px clamp(22px, 4vw, 64px);
+  padding-block: clamp(26px, 3.2vw, 42px);
+  border-top: 1px solid var(--line);
+}
+.res-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.res-no {
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  font-variant-numeric: tabular-nums;
+  color: var(--brass);
+}
+.res-tag {
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--navy);
+}
+.res-year {
+  font-size: 0.8125rem;
+  color: var(--meta);
+}
+.res-item h3 {
+  font-size: clamp(1.125rem, 1.7vw, 1.45rem);
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  max-width: 36ch;
+}
+.res-desc {
+  margin-top: 12px;
+  font-size: 0.9375rem;
+  line-height: 1.85;
+  color: var(--muted);
+  max-width: 64ch;
+}
+.res-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  margin-top: 16px;
+  font-size: 0.8125rem;
+}
+.res-links a {
+  font-weight: 600;
+  color: var(--navy);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 2px;
+}
+.res-links a:hover { border-color: var(--navy); }
+html[data-lang="zh"] .res-item h3,
+html[data-lang="zh"] .res-desc { line-height: 1.62; }
+
+@media (max-width: 760px) {
+  .res-item { grid-template-columns: 1fr; gap: 10px; }
+  .res-meta { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
 }
 
 /* ==========================================================================
