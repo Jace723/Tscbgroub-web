@@ -29,6 +29,7 @@ window.TSCB_SHARE_PATHS = {
 "geo-strategy-models-jace-shim-en": "/insight-b/geo-strategy-models-jace-shim-en/",
 "krw-stablecoin-law-faq-2026": "/insight-b/krw-stablecoin-law-faq-2026/",
 "population-decline-2030-business-inflection": "/insight-b/population-decline-2030-business-inflection/",
+"stablecoin-corporate-treasury-trade-settlement-2026": "/insight-b/stablecoin-corporate-treasury-trade-settlement-2026/",
 "stqp-model": "/insight-b/stqp-model/",
 "stqp-model-en": "/insight-b/stqp-model-en/",
 "stqp-model-story": "/insight-b/stqp-model-story/",
