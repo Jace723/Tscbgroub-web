@@ -36,7 +36,7 @@
 - [문의 (CONTACT)](https://tscbgroup.com/contact): info@tscbgroup.com · +82 (0)70 7743 0723 · 경기도 안양시 동안구 인덕원로24번길 17-1
 
 ## INSIGHT B 아카이브
-2015년부터 2026년까지 146편(2026-12-28 기준: ESG 110, AI·AEO·GEO 27, 비즈니스 모델링 9). 각 칼럼은 `https://tscbgroup.com/insight-b?post=<slug>`로 바로 열린다. 전체 목록은 [INSIGHT B](https://tscbgroup.com/insight-b)에 있다.
+2015년부터 2026년까지 147편(2026-12-29 기준: ESG 110, AI·AEO·GEO 27, 비즈니스 모델링 10). 각 칼럼은 `https://tscbgroup.com/insight-b?post=<slug>`로 바로 열린다. 전체 목록은 [INSIGHT B](https://tscbgroup.com/insight-b)에 있다.
 
 - [AEO 실전 가이드: 인용 격차를 없애는 4대 전략 프레임워크](https://tscbgroup.com/insight-b?post=aeo-geo-frameworks-practical-guide): AI 검색 시대 인용 격차를 다루는 3C-AI·VRIO-D·STQP·E-E-A-T-C 실전 적용.
 - [3C-AI 모형이란? AI 시대 경쟁자를 다시 찾는 법](https://tscbgroup.com/insight-b?post=3c-ai-model-story) · [VRIO-D 모형이란? 내 강점이 고객 눈에 보이게 만드는 법](https://tscbgroup.com/insight-b?post=vrio-d-model-story) · [STQP 모형이란? 고객의 질문으로 포지셔닝하는 법](https://tscbgroup.com/insight-b?post=stqp-model-story): 『AI 승자독식』의 전략 모형 해설.
