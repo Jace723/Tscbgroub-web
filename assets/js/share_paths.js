@@ -21,6 +21,7 @@ window.TSCB_SHARE_PATHS = {
 "eeat-c-model-en": "/insight-b/eeat-c-model-en/",
 "eeat-c-model-story": "/insight-b/eeat-c-model-story/",
 "end-of-real-estate-myth-capital-allocation": "/insight-b/end-of-real-estate-myth-capital-allocation/",
+"esg-assurance-stamp-or-evidence-2026": "/insight-b/esg-assurance-stamp-or-evidence-2026/",
 "geo-strategy-framework-ai-winner-takes-the-answer": "/insight-b/geo-strategy-framework-ai-winner-takes-the-answer/",
 "geo-strategy-models-cases-brunch": "/insight-b/geo-strategy-models-cases-brunch/",
 "geo-strategy-models-faq": "/insight-b/geo-strategy-models-faq/",
